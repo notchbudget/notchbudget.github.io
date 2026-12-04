@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3QB9J9S2QN.com.natemay.notch", "3QB9J9S2QN.com.natemay.notch.beta", "3QB9J9S2QN.com.natemay.notch.dev"],
+        "components": [{ "/": "/plaid/*", "comment": "Plaid Link's return from a bank's own sign-in" }]
+      }
+    ]
+  }
+}
